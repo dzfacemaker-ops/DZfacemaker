@@ -172,6 +172,13 @@ const database = {
 
         ], 
         },
+    "Trendyol Süper Lig": { 
+        "Galatasaray SK": [
+            { name: "Aleksey Batrakov", img: "Images2/Screenshot 2026-12-03 170338.png", details: "Premium high quality ultra-textured face pack for PES 17.", link: " https://ouo.io/J99G7r5 ", game: "17", added: "2026-12-03" },     
+            { name: "Aleksey Batrakov", img: "Images2/Screenshot 2026-12-03 162211.png", details: "Premium high quality ultra-textured face pack for PES 21.", link: " https://ouo.io/vt1DzX ", game: "21", added: "2026-12-03" },       
+
+        ], 
+        },
     "3F Superliga": { 
         "FC Kobenhavn": [
             { name: "Viktor Dadason", img: "Images2/Screenshot 2026-11-20 173101.png", details: "Premium high quality ultra-textured face pack for PES 17.", link: " https://ouo.io/svsfP9 ", game: "17", added: "2026-11-20" },     
